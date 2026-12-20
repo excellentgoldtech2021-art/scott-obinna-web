@@ -11,6 +11,7 @@ document.addEventListener('DOMContentLoaded', () => {
   initAIChatbot();
   initWhatsAppAIChat();
   initScrollControls();
+  initAnimationsAndInteractivity();
 });
 
 /* --------------------------------------------------------------------------
@@ -507,6 +508,64 @@ function initScrollControls() {
   if (downBtn) {
     downBtn.addEventListener('click', () => {
       window.scrollTo({ top: document.documentElement.scrollHeight, behavior: 'smooth' });
+    });
+  }
+}
+
+/* --------------------------------------------------------------------------
+   9. Scroll-Reveal Animations, Reading Progress Bar & 3D Card Tilt
+   -------------------------------------------------------------------------- */
+function initAnimationsAndInteractivity() {
+  // 1. Top reading progress bar
+  const bar = document.createElement('div');
+  bar.className = 'scroll-progress-bar';
+  document.body.prepend(bar);
+
+  window.addEventListener('scroll', () => {
+    const scrollTop = window.scrollY || document.documentElement.scrollTop;
+    const docHeight = document.documentElement.scrollHeight - window.innerHeight;
+    const pct = docHeight > 0 ? Math.min(100, (scrollTop / docHeight) * 100) : 0;
+    bar.style.width = pct + '%';
+  }, { passive: true });
+
+  // 2. Scroll-reveal with IntersectionObserver
+  const targets = document.querySelectorAll(
+    '.design-card, .feature-box, .process-step, .stat-item, .contact-card, .form-card, .cta-banner, .split-image'
+  );
+  targets.forEach((el, idx) => {
+    el.classList.add('reveal');
+    el.style.transitionDelay = `${(idx % 4) * 70}ms`;
+  });
+
+  if ('IntersectionObserver' in window) {
+    const obs = new IntersectionObserver(
+      (entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('is-visible');
+            obs.unobserve(entry.target);
+          }
+        });
+      },
+      { threshold: 0.12 }
+    );
+    targets.forEach((el) => obs.observe(el));
+  } else {
+    targets.forEach((el) => el.classList.add('is-visible'));
+  }
+
+  // 3. Subtle 3D tilt interactivity on design cards (desktop)
+  if (window.matchMedia('(hover: hover)').matches) {
+    document.querySelectorAll('.design-card').forEach((card) => {
+      card.addEventListener('mousemove', (e) => {
+        const rect = card.getBoundingClientRect();
+        const x = (e.clientX - rect.left) / rect.width - 0.5;
+        const y = (e.clientY - rect.top) / rect.height - 0.5;
+        card.style.transform = `perspective(900px) rotateX(${(-y * 4).toFixed(2)}deg) rotateY(${(x * 4).toFixed(2)}deg) translateY(-6px)`;
+      });
+      card.addEventListener('mouseleave', () => {
+        card.style.transform = '';
+      });
     });
   }
 }
