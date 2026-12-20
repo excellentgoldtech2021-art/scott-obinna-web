@@ -1,34 +1,30 @@
 <?php
 /**
  * Template Name: Gallery Page
- * Description: 16-project photo catalog & lightbox for Scott Obinna Architectural Metal Works.
+ * Description: High-resolution 12-project photo catalog & lightbox for Scott Obinna Architectural Metal Works.
  */
 get_header();
 $img_uri = get_template_directory_uri() . '/assets/images';
 
 $catalog_items = array(
-  array( 'img' => 'catalog-01.jpg', 'cat' => 'glass balcony', 'tag' => 'Frameless Glass', 'title' => 'Mezzanine Frameless Glass Gallery', 'desc' => 'Seamless upper-level tempered glass balustrade engineered for open-plan duplex living spaces.', 'service' => 'Frameless Glass' ),
-  array( 'img' => 'catalog-02.jpg', 'cat' => 'glass staircase', 'tag' => 'Glass & Steel', 'title' => 'Glass & Stainless Marble Staircase', 'desc' => 'Custom clear tempered glass panels paired with mirror-polished stainless handrails on dark marble treads.', 'service' => 'Frameless Glass' ),
   array( 'img' => 'catalog-03.jpg', 'cat' => 'gates', 'tag' => 'Stainless Gate', 'title' => 'Royal Blue & Gold Laser-Cut Gate', 'desc' => 'Signature custom sliding entrance gate with royal blue architectural panels and brushed gold geometric inlays.', 'service' => 'Stainless Steel Gate' ),
-  array( 'img' => 'catalog-04.jpg', 'cat' => 'glass staircase', 'tag' => 'Frameless', 'title' => 'Minimalist Frameless Glass Staircase', 'desc' => '12mm toughened glass stair enclosure with slim matte-black top cap rail for crisp modern lines.', 'service' => 'Frameless Glass' ),
   array( 'img' => 'catalog-05.jpg', 'cat' => 'gates', 'tag' => 'Security Gate', 'title' => 'Black & Gold Laser-Cut Security Gate', 'desc' => 'Heavy-duty perimeter gate with precision CNC-cut dark panels, gold highlights, and reinforced pillar mounts.', 'service' => 'Iron Gate' ),
-  array( 'img' => 'catalog-06.jpg', 'cat' => 'staircase', 'tag' => 'Stainless Steel', 'title' => 'Classic Vertical-Baluster Staircase', 'desc' => 'Bright mirror-finish Grade 304 stainless steel handrail with heavy-gauge vertical balusters and ball finials.', 'service' => 'Stainless Steel Railings' ),
-  array( 'img' => 'catalog-07.jpg', 'cat' => 'balcony', 'tag' => 'Balcony', 'title' => 'Curved-Wave Stainless Balcony Railing', 'desc' => 'Architectural S-curved stainless steel balusters crafted for exterior balconies with zero-rust weather protection.', 'service' => 'Stainless Steel Railings' ),
-  array( 'img' => 'catalog-08.jpg', 'cat' => 'balcony staircase', 'tag' => 'Porch & Steps', 'title' => 'Entrance Porch & Step Railing', 'desc' => 'Custom front-porch and step guardrail featuring decorative gold-ringed stainless balusters.', 'service' => 'Stainless Steel Railings' ),
-  array( 'img' => 'catalog-09.jpg', 'cat' => 'balcony', 'tag' => 'Gold Accent', 'title' => 'Gold Medallion Laser-Cut Balcony', 'desc' => 'Bespoke circular medallion laser-cut gold infill panels framed in heavy brushed stainless steel.', 'service' => 'Stainless Steel Railings' ),
-  array( 'img' => 'catalog-10.jpg', 'cat' => 'balcony', 'tag' => 'Balcony', 'title' => 'Royal Crest Stainless & Gold Railing', 'desc' => 'Double-frame stainless steel terrace railing accented with a central gold-finished ornamental motif.', 'service' => 'Stainless Steel Railings' ),
-  array( 'img' => 'catalog-11.jpg', 'cat' => 'balcony glass', 'tag' => 'Full Facade', 'title' => 'Modern Duplex Facade Balcony System', 'desc' => 'Full-width upper terrace stainless & glass balustrade system tailored for contemporary residential facades.', 'service' => 'Frameless Glass' ),
-  array( 'img' => 'catalog-12.jpg', 'cat' => 'staircase', 'tag' => 'Luxury Stair', 'title' => 'Crystal-Accent Stainless Staircase', 'desc' => 'Polished stainless steel staircase railings featuring decorative crystal-style mid-baluster collars.', 'service' => 'Stainless Steel Railings' ),
-  array( 'img' => 'catalog-13.jpg', 'cat' => 'balcony staircase', 'tag' => 'Gold & Steel', 'title' => 'Gold & Stainless Corridor Balustrade', 'desc' => 'Long-span interior gallery guardrail finished in warm brushed gold and polished stainless steel.', 'service' => 'Stainless Steel Railings' ),
-  array( 'img' => 'catalog-14.jpg', 'cat' => 'staircase', 'tag' => 'Modern Stair', 'title' => 'Geometric Black & Gold Staircase', 'desc' => 'Contemporary dark-tread staircase fitted with sleek black-and-gold architectural metal balusters.', 'service' => 'Stainless Steel Railings' ),
-  array( 'img' => 'catalog-15.jpg', 'cat' => 'staircase', 'tag' => 'Multi-Level', 'title' => 'Multi-Level Classic Stainless Staircase', 'desc' => 'Continuous multi-flight stainless steel staircase system with precision-curved landing turns.', 'service' => 'Stainless Steel Railings' ),
-  array( 'img' => 'catalog-16.jpg', 'cat' => 'staircase', 'tag' => 'Horizontal Bar', 'title' => 'Horizontal-Bar Stainless Staircase', 'desc' => 'Clean minimalist horizontal-tube stainless steel railing for modern residential and office staircases.', 'service' => 'Stainless Steel Railings' ),
+  array( 'img' => 'catalog-01.jpg', 'cat' => 'railings', 'tag' => 'Frameless Glass', 'title' => 'Mezzanine Frameless Glass Gallery', 'desc' => 'Seamless upper-level tempered glass balustrade engineered for open-plan duplex living spaces.', 'service' => 'Frameless Glass' ),
+  array( 'img' => 'catalog-09.jpg', 'cat' => 'railings', 'tag' => 'Gold Accent', 'title' => 'Gold Medallion Laser-Cut Balcony', 'desc' => 'Bespoke circular medallion laser-cut gold infill panels framed in heavy brushed stainless steel.', 'service' => 'Stainless Steel Railings' ),
+  array( 'img' => 'hero-1.jpg', 'cat' => 'gates', 'tag' => 'Luxury Entry', 'title' => 'Brushed 304 Stainless Steel Villa Gate', 'desc' => 'Grand residential entrance gate with laser-cut architectural geometry and motorized sliding track.', 'service' => 'Stainless Steel Gate' ),
+  array( 'img' => 'hero-2.jpg', 'cat' => 'railings', 'tag' => 'Staircase', 'title' => 'Mirror-Polished Stainless & Glass Staircase', 'desc' => 'Precision TIG-welded stainless steel handrails with vertical balusters and clear tempered glass panels.', 'service' => 'Stainless Steel Railings' ),
+  array( 'img' => 'hero-3.jpg', 'cat' => 'canopies', 'tag' => 'Carport', 'title' => 'Cantilevered Steel & Polycarbonate Carport', 'desc' => 'Multi-bay structural steel truss carport with smoke-tinted UV-shielded polycarbonate roofing.', 'service' => 'Carport' ),
+  array( 'img' => 'hero-4.jpg', 'cat' => 'gates', 'tag' => 'Iron Gate', 'title' => 'Ornate Wrought Iron & Gold Gate', 'desc' => 'Matte-black heavy wrought iron sliding security gate accented with brushed gold geometric details.', 'service' => 'Iron Gate' ),
+  array( 'img' => 'hero-5.jpg', 'cat' => 'railings', 'tag' => 'Terrace Glass', 'title' => 'Frameless Glass Upper Terrace Balustrade', 'desc' => '12mm toughened safety glass mounted in marine-grade brushed stainless steel spigots.', 'service' => 'Frameless Glass' ),
+  array( 'img' => 'service-downparlour.jpg', 'cat' => 'canopies', 'tag' => 'Downparlour', 'title' => 'Curved Royal-Blue Downparlour Canopy', 'desc' => 'Custom arched polycarbonate porch & window awning supported by powder-coated steel brackets.', 'service' => 'Downparlour Canopy' ),
+  array( 'img' => 'hero-6.jpg', 'cat' => 'craft', 'tag' => 'Scaffolding', 'title' => 'Commercial Galvanized Steel Scaffolding', 'desc' => 'High-load tubular and H-frame steel scaffolding erected cleanly for multi-story construction.', 'service' => 'Scaffolding' ),
+  array( 'img' => 'service-workshop.jpg', 'cat' => 'craft', 'tag' => 'Workshop', 'title' => 'Precision TIG-Welding Craftsmanship', 'desc' => 'Master fabricators welding and polishing Grade 304/316 stainless steel balustrades in our workshop.', 'service' => 'Stainless Steel Railings' ),
 );
 ?>
 
   <section class="page-hero" style="background-image: url('<?php echo esc_url( $img_uri . '/catalog-03.jpg' ); ?>');">
     <div class="container">
-      <span class="section-eyebrow">Completed Installations Catalog</span>
+      <span class="section-eyebrow">High-Resolution Project Showcase</span>
       <h1>Real Project Gallery &amp; Custom Designs</h1>
     </div>
   </section>
@@ -36,11 +32,11 @@ $catalog_items = array(
   <section class="section">
     <div class="container">
       <div class="filter-tabs" role="tablist" aria-label="Filter Gallery">
-        <button type="button" class="filter-tab active" data-filter="all">All Projects (16)</button>
-        <button type="button" class="filter-tab" data-filter="staircase">Staircase Railings</button>
-        <button type="button" class="filter-tab" data-filter="balcony">Balcony &amp; Terrace</button>
+        <button type="button" class="filter-tab active" data-filter="all">All Projects (12)</button>
         <button type="button" class="filter-tab" data-filter="gates">Gates</button>
-        <button type="button" class="filter-tab" data-filter="glass">Frameless Glass</button>
+        <button type="button" class="filter-tab" data-filter="railings">Railings &amp; Glass</button>
+        <button type="button" class="filter-tab" data-filter="canopies">Carports &amp; Canopies</button>
+        <button type="button" class="filter-tab" data-filter="craft">Workshop &amp; Scaffolding</button>
       </div>
 
       <div class="cards-grid">
