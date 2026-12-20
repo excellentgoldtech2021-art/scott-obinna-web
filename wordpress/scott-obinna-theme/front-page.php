@@ -216,6 +216,48 @@ $img_uri = get_template_directory_uri() . '/assets/images';
     </div>
   </section>
 
+  <!-- Real Project Catalog Showcase -->
+  <section class="section section-white">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-eyebrow">Real Installed Work</span>
+        <h2 class="section-title">Featured Catalog Designs</h2>
+        <p class="section-subtitle">Explore real stainless steel staircases, gold-accented balconies, frameless glass, and laser-cut gates fabricated by Scott Obinna.</p>
+      </div>
+
+      <div class="cards-grid">
+        <article class="design-card">
+          <div class="design-card-media"><img src="<?php echo esc_url( $img_uri . '/catalog-03.jpg' ); ?>" alt="Royal Blue & Gold Laser-Cut Gate" loading="lazy" /><span class="design-card-tag">Catalog #03</span></div>
+          <div class="design-card-body"><h3>Royal Blue &amp; Gold Laser-Cut Gate</h3><p>Custom sliding architectural gate with royal blue panels and brushed gold geometric accents.</p><div class="design-card-footer"><button type="button" class="btn btn-primary btn-sm" data-open-booking data-service="Stainless Steel Gate">Book Design</button><a href="<?php echo esc_url( scott_obinna_page_url( 'gallery' ) ); ?>" class="btn btn-outline btn-sm">View Gallery</a></div></div>
+        </article>
+        <article class="design-card">
+          <div class="design-card-media"><img src="<?php echo esc_url( $img_uri . '/catalog-02.jpg' ); ?>" alt="Glass & Stainless Marble Staircase" loading="lazy" /><span class="design-card-tag">Catalog #02</span></div>
+          <div class="design-card-body"><h3>Glass &amp; Stainless Marble Staircase</h3><p>Toughened clear glass balustrades paired with mirror-polished stainless steel handrails.</p><div class="design-card-footer"><button type="button" class="btn btn-primary btn-sm" data-open-booking data-service="Frameless Glass">Book Design</button><a href="<?php echo esc_url( scott_obinna_page_url( 'gallery' ) ); ?>" class="btn btn-outline btn-sm">View Gallery</a></div></div>
+        </article>
+        <article class="design-card">
+          <div class="design-card-media"><img src="<?php echo esc_url( $img_uri . '/catalog-09.jpg' ); ?>" alt="Gold Medallion Laser-Cut Balcony" loading="lazy" /><span class="design-card-tag">Catalog #09</span></div>
+          <div class="design-card-body"><h3>Gold Medallion Laser-Cut Balcony</h3><p>Ornamental circular laser-cut gold infill panels framed in heavy-gauge brushed stainless steel.</p><div class="design-card-footer"><button type="button" class="btn btn-primary btn-sm" data-open-booking data-service="Stainless Steel Railings">Book Design</button><a href="<?php echo esc_url( scott_obinna_page_url( 'gallery' ) ); ?>" class="btn btn-outline btn-sm">View Gallery</a></div></div>
+        </article>
+        <article class="design-card">
+          <div class="design-card-media"><img src="<?php echo esc_url( $img_uri . '/catalog-05.jpg' ); ?>" alt="Black & Gold Laser-Cut Security Gate" loading="lazy" /><span class="design-card-tag">Catalog #05</span></div>
+          <div class="design-card-body"><h3>Black &amp; Gold Laser-Cut Security Gate</h3><p>CNC-cut dark security gate panels with gold highlights and reinforced concrete pillar mounts.</p><div class="design-card-footer"><button type="button" class="btn btn-primary btn-sm" data-open-booking data-service="Iron Gate">Book Design</button><a href="<?php echo esc_url( scott_obinna_page_url( 'gallery' ) ); ?>" class="btn btn-outline btn-sm">View Gallery</a></div></div>
+        </article>
+        <article class="design-card">
+          <div class="design-card-media"><img src="<?php echo esc_url( $img_uri . '/catalog-07.jpg' ); ?>" alt="Curved-Wave Stainless Balcony Railing" loading="lazy" /><span class="design-card-tag">Catalog #07</span></div>
+          <div class="design-card-body"><h3>Curved-Wave Stainless Balcony Railing</h3><p>Architectural S-curved stainless steel balusters built for exterior terraces and balconies.</p><div class="design-card-footer"><button type="button" class="btn btn-primary btn-sm" data-open-booking data-service="Stainless Steel Railings">Book Design</button><a href="<?php echo esc_url( scott_obinna_page_url( 'gallery' ) ); ?>" class="btn btn-outline btn-sm">View Gallery</a></div></div>
+        </article>
+        <article class="design-card">
+          <div class="design-card-media"><img src="<?php echo esc_url( $img_uri . '/catalog-12.jpg' ); ?>" alt="Crystal-Accent Stainless Staircase" loading="lazy" /><span class="design-card-tag">Catalog #12</span></div>
+          <div class="design-card-body"><h3>Crystal-Accent Stainless Staircase</h3><p>Polished stainless steel staircase railings featuring decorative crystal-style baluster collars.</p><div class="design-card-footer"><button type="button" class="btn btn-primary btn-sm" data-open-booking data-service="Stainless Steel Railings">Book Design</button><a href="<?php echo esc_url( scott_obinna_page_url( 'gallery' ) ); ?>" class="btn btn-outline btn-sm">View Gallery</a></div></div>
+        </article>
+      </div>
+
+      <div style="text-align:center;margin-top:42px;">
+        <a href="<?php echo esc_url( scott_obinna_page_url( 'gallery' ) ); ?>" class="btn btn-primary">Explore All 16 Catalog Designs &rarr;</a>
+      </div>
+    </div>
+  </section>
+
   <!-- CTA Banner -->
   <section class="section" style="padding-top:20px;">
     <div class="container">

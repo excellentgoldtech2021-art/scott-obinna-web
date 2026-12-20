@@ -27,6 +27,7 @@ $img_uri = get_template_directory_uri() . '/assets/images';
           <ul class="footer-links">
             <li><a href="<?php echo esc_url( scott_obinna_page_url( 'home' ) ); ?>">Home</a></li>
             <li><a href="<?php echo esc_url( scott_obinna_page_url( 'services' ) ); ?>">Services &amp; Design Cards</a></li>
+            <li><a href="<?php echo esc_url( scott_obinna_page_url( 'gallery' ) ); ?>">Project Gallery</a></li>
             <li><a href="<?php echo esc_url( scott_obinna_page_url( 'about' ) ); ?>">About Scott Obinna</a></li>
             <li><a href="<?php echo esc_url( scott_obinna_page_url( 'contact' ) ); ?>">Contact &amp; Quote</a></li>
           </ul>

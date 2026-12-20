@@ -62,6 +62,7 @@ function so_core_maybe_create_pages() {
 	$pages = array(
 		'home'     => array( 'title' => 'Home', 'template' => '' ),
 		'services' => array( 'title' => 'Services', 'template' => 'page-services.php' ),
+		'gallery'  => array( 'title' => 'Gallery', 'template' => 'page-gallery.php' ),
 		'about'    => array( 'title' => 'About', 'template' => 'page-about.php' ),
 		'contact'  => array( 'title' => 'Contact', 'template' => 'page-contact.php' ),
 	);

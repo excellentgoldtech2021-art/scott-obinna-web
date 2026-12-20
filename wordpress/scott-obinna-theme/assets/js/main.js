@@ -12,6 +12,7 @@ document.addEventListener('DOMContentLoaded', () => {
   initWhatsAppAIChat();
   initScrollControls();
   initAnimationsAndInteractivity();
+  initGalleryLightbox();
 });
 
 /* --------------------------------------------------------------------------
@@ -566,6 +567,48 @@ function initAnimationsAndInteractivity() {
       card.addEventListener('mouseleave', () => {
         card.style.transform = '';
       });
+    });
+  }
+}
+
+/* --------------------------------------------------------------------------
+   10. Gallery Lightbox Preview
+   -------------------------------------------------------------------------- */
+function initGalleryLightbox() {
+  const lightbox = document.getElementById('galleryLightbox');
+  if (!lightbox) return;
+
+  const imgEl = document.getElementById('lightboxImg');
+  const titleEl = document.getElementById('lightboxTitle');
+  const tagEl = document.getElementById('lightboxTag');
+  const bookBtn = document.getElementById('lightboxBookBtn');
+  const closeBtn = lightbox.querySelector('.modal-close');
+
+  document.querySelectorAll('[data-lightbox-img]').forEach((trigger) => {
+    trigger.addEventListener('click', () => {
+      if (imgEl) imgEl.src = trigger.dataset.lightboxImg || '';
+      if (imgEl) imgEl.alt = trigger.dataset.lightboxTitle || 'Scott Obinna Project';
+      if (titleEl) titleEl.textContent = trigger.dataset.lightboxTitle || '';
+      if (tagEl) tagEl.textContent = trigger.dataset.lightboxTag || '';
+      if (bookBtn) bookBtn.dataset.service = trigger.dataset.lightboxService || 'Stainless Steel Railings';
+      lightbox.classList.add('open');
+      document.body.style.overflow = 'hidden';
+    });
+  });
+
+  function closeLightbox() {
+    lightbox.classList.remove('open');
+    document.body.style.overflow = '';
+  }
+
+  if (closeBtn) closeBtn.addEventListener('click', closeLightbox);
+  lightbox.addEventListener('click', (e) => {
+    if (e.target === lightbox) closeLightbox();
+  });
+  if (bookBtn) {
+    bookBtn.addEventListener('click', () => {
+      closeLightbox();
+      openBookingModal(bookBtn.dataset.service || '');
     });
   }
 }

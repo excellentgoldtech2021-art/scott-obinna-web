@@ -1131,6 +1131,73 @@ textarea.form-control {
 }
 
 /* ==========================================================================
+   Gallery Lightbox Modal
+   ========================================================================== */
+.lightbox-backdrop {
+  position: fixed;
+  inset: 0;
+  background: rgba(4, 16, 36, 0.86);
+  backdrop-filter: blur(8px);
+  z-index: 1150;
+  display: none;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+}
+
+.lightbox-backdrop.open {
+  display: flex;
+}
+
+.lightbox-card {
+  background: #ffffff;
+  border-radius: var(--radius-lg);
+  max-width: 760px;
+  width: 100%;
+  overflow: hidden;
+  box-shadow: var(--shadow-lg);
+  position: relative;
+  animation: slideTextIn 0.28s ease;
+}
+
+.lightbox-card img {
+  width: 100%;
+  max-height: 62vh;
+  object-fit: cover;
+  background: #041024;
+}
+
+.lightbox-body {
+  padding: 22px 26px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.gallery-zoom-btn {
+  position: absolute;
+  top: 14px;
+  right: 14px;
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  background: rgba(4, 16, 36, 0.78);
+  color: #ffffff;
+  display: grid;
+  place-items: center;
+  font-size: 1rem;
+  backdrop-filter: blur(6px);
+  transition: var(--transition);
+}
+
+.gallery-zoom-btn:hover {
+  background: var(--accent-gold);
+  transform: scale(1.1);
+}
+
+/* ==========================================================================
    Booking Modal
    ========================================================================== */
 .modal-backdrop {

@@ -54,6 +54,7 @@ $img_uri = get_template_directory_uri() . '/assets/images';
           <ul class="nav-links">
             <li><a href="<?php echo esc_url( scott_obinna_page_url( 'home' ) ); ?>" class="<?php echo is_front_page() ? 'active' : ''; ?>">Home</a></li>
             <li><a href="<?php echo esc_url( scott_obinna_page_url( 'services' ) ); ?>" class="<?php echo is_page( 'services' ) ? 'active' : ''; ?>">Services</a></li>
+            <li><a href="<?php echo esc_url( scott_obinna_page_url( 'gallery' ) ); ?>" class="<?php echo is_page( 'gallery' ) ? 'active' : ''; ?>">Gallery</a></li>
             <li><a href="<?php echo esc_url( scott_obinna_page_url( 'about' ) ); ?>" class="<?php echo is_page( 'about' ) ? 'active' : ''; ?>">About</a></li>
             <li><a href="<?php echo esc_url( scott_obinna_page_url( 'contact' ) ); ?>" class="<?php echo is_page( 'contact' ) ? 'active' : ''; ?>">Contact</a></li>
           </ul>
@@ -72,6 +73,7 @@ $img_uri = get_template_directory_uri() . '/assets/images';
   <nav class="mobile-menu" id="mobileMenu" aria-label="Mobile Navigation">
     <a href="<?php echo esc_url( scott_obinna_page_url( 'home' ) ); ?>">Home</a>
     <a href="<?php echo esc_url( scott_obinna_page_url( 'services' ) ); ?>">Services &amp; Products</a>
+    <a href="<?php echo esc_url( scott_obinna_page_url( 'gallery' ) ); ?>">Project Gallery</a>
     <a href="<?php echo esc_url( scott_obinna_page_url( 'about' ) ); ?>">About Us</a>
     <a href="<?php echo esc_url( scott_obinna_page_url( 'contact' ) ); ?>">Contact &amp; Quote</a>
     <button type="button" class="btn btn-primary" data-open-booking>Book Free Site Inspection</button>
